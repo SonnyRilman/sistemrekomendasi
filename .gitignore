@@ -1,0 +1,17 @@
+# Streamlit cache
+.streamlit/
+static/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.env
+
+# Inspect & Temp scripts
+inspect_data.py
+inspect_rating.py
+dump_data_info.py
+data_structure.json
+error.txt
